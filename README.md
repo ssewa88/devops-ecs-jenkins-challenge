@@ -164,24 +164,20 @@ docker push 305601180466.dkr
 
 and the reason for each step
 
-Perfect 👏🏾 Gabriel — this version includes what you did + why you did it, written clean and simple for GitHub.
-
-You can replace your current README with this.
-
 🚀 DevOps Tech Challenge 1
 CI/CD Pipeline with Jenkins, Docker, ECR & ECS (Fargate)
 
 This project demonstrates a complete end-to-end CI/CD pipeline:
 
-✅ Jenkins running on EC2
+ Jenkins running on EC2
 
-✅ Docker image builds
+ Docker image builds
 
-✅ Push images to AWS ECR
+ Push images to AWS ECR
 
-✅ Deploy to ECS Fargate
+ Deploy to ECS Fargate
 
-✅ GitHub Webhook for automatic deployments
+ GitHub Webhook for automatic deployments
 
 🏗️ Architecture Overview
 
